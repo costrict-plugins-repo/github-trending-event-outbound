@@ -1,0 +1,26 @@
+{
+  "name": "event-outbound",
+  "description": "Create buyer-first email and LinkedIn outreach for B2B trade shows and conferences. Built from 20K+ outbound touches reviewed across 50+ events. Runs in Claude Code and Claude Cowork with no extra API key.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Luminik",
+    "email": "prasad@luminik.io",
+    "url": "https://www.luminik.io"
+  },
+  "homepage": "https://www.luminik.io/tools/event-outbound",
+  "repository": "https://github.com/luminik-io/event-outbound-skill",
+  "license": "MIT",
+  "keywords": [
+    "sdr",
+    "ae",
+    "event-marketing",
+    "cold-email",
+    "cold-outbound",
+    "linkedin",
+    "trade-shows",
+    "conferences",
+    "sales-enablement",
+    "field-marketing",
+    "demand-generation"
+  ]
+}
